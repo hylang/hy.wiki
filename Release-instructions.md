@@ -4,6 +4,7 @@ Short and dirty list of things to do when new version is released.
 2. Build and test PyPi package on your local machine (https://packaging.python.org/distributing/ for complete instructions)
    * setup.py hopefully is up to date, but it doesn't hurt to have a look. Especially package_data for hy code
    * ```python setup.py sdist``` to create source distribution
+     * Make sure the new release is tagged and that `version.py` is up to date (run `python get_version.py`) before making the final distribution packages
    * create a new virtualenv and install created package there for testing
 3. Tag release in GitHub
 4. Let @paultag know that things are ready, he can build and upload official package into PyPi

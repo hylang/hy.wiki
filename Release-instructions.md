@@ -7,7 +7,7 @@ Short and dirty list of things to do when new version is released.
      * Make sure the new release is tagged and that `version.py` is up to date (run `python get_version.py`) before making the final distribution packages
    * create a new virtualenv and install created package there for testing
 3. Tag release in GitHub
-4. Let @paultag know that things are ready, he can build and upload official package into PyPi
+4. Let @paultag and @Kodiologist know that things are ready, either of them can build and upload official package into PyPi
 5. Let somebody (@paultag or @tianon for example) know that Debian and Docker releases should be done
 6. Enjoy the new version of Hy and write some cool stuff with it
 7. Don't forget to notify the world that new cool version is available:

@@ -8,4 +8,6 @@
 
 # Companies
 
+| Company name | Use Case |
+|--------------|-------------|
 | [Findmate](https://findmate.app) | Used for internal reporting/meta info processing |

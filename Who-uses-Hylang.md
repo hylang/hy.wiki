@@ -8,4 +8,4 @@
 
 # Companies
 
-TBD
+| [Findmate](https://findmate.app) | Used for internal reporting/meta info processing |

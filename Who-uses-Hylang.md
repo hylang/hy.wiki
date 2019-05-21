@@ -5,6 +5,7 @@
 | [Adderall](https://github.com/algernon/adderall) | A miniKanren implementation in Hy. |
 | [HyTest](https://github.com/kirbyfan64/hytest) | A unit testing framework for Hy. |
 | [siringa](https://github.com/h2non/siringa) | Minimalist dependency injection written in Hy. |
+| [j2do](https://github.com/Pebaz/j2do) | Use Jinja2 templates from the command line! |
 
 # Companies
 

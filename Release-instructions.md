@@ -15,6 +15,7 @@ Short and dirty list of things to do when new version is released.
    * https://github.com/hylang/hy/releases
 4. Let @paultag and @Kodiologist know that things are ready, either of them can build and upload official package into PyPi
    * `twine upload dist/*`
+5. Use the new release of Hy for [the web console](https://github.com/hylang/hy-interpreter/).
 5. Let somebody (@paultag or @tianon for example) know that Debian and Docker releases should be done
 6. Enjoy the new version of Hy and write some cool stuff with it
 7. Don't forget to notify the world that new cool version is available:

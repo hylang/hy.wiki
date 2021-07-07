@@ -9,7 +9,7 @@ Short and dirty list of things to do when new version is released.
    * `python3 setup.py bdist_wheel --universal` to create the wheel
    * Create a new virtualenv and install the created package there for testing
      * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [source distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy``
-     * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [wheel distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy``
+     * Likewise with the wheel distribution file
 3. Tag release in GitHub
    * `git push --tags`
    * https://github.com/hylang/hy/releases

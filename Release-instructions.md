@@ -6,7 +6,7 @@ Short and dirty list of things to do when new version is released.
    * `git clean -dfx`
    * Make sure the new release is tagged (`git tag x.y.z -m 'Version x.y.z'`) and that `version.py` is up to date (run `python3 get_version.py`) before making the final distribution packages
    * `python3 setup.py sdist` to create the source distribution
-   * `python3 setup.py bdist_wheel --universal` to create the wheel
+   * `python3 setup.py bdist_wheel` to create the wheel
    * Create a new virtualenv and install the created package there for testing
      * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [source distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy``
      * Likewise with the wheel distribution file

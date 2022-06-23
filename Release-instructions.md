@@ -1,19 +1,18 @@
-Short and dirty list of things to do when new version is released.
-
-1. Check NEWS file and update it if needed. Often this means going through the commits since the previous release
-2. Build and test PyPi package on your local machine (https://packaging.python.org/distributing/ for complete instructions)
-   * setup.py hopefully is up to date, but it doesn't hurt to have a look. Especially package_data for hy code
+1. Set the release date in NEWS and merge the pull request for the new release.
+2. Build and test the PyPI package on your local machine (see https://packaging.python.org/distributing/ for complete instructions).
    * `git clean -dfx`
-   * Make sure the new release is tagged (`git tag x.y.z -m 'Version x.y.z'`) and that `version.py` is up to date (run `python3 get_version.py`) before making the final distribution packages
-   * `python3 setup.py sdist` to create the source distribution
-   * `python3 setup.py bdist_wheel` to create the wheel
-   * Create a new virtualenv and install the created package there for testing
+   * Make sure the new release is tagged (`git tag x.y.z -m 'Version x.y.z'`) and that `version.py` is up to date (run `python3 get_version.py`) before making the final distribution package.
+   * `python3 setup.py sdist` to create the source distribution.
+     * We no longer distribute wheels, because this prevents precompiling the Hy code during installation.
+   * Create a new virtualenv and install the created package there for testing:
      * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [source distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy``
-     * Likewise with the wheel distribution file
-3. Tag release in GitHub
-   * `git push --tags`
-   * https://github.com/hylang/hy/releases
-4. Let @paultag and @Kodiologist know that things are ready, either of them can build and upload official package into PyPi
+3. Publish the release on GitHub.
+   * `git push --tags origin`
+   * Add an item to https://github.com/hylang/hy/releases .
+4. Fast-forward the `stable` branch on GitHub.
+5. Check that all's well with the documentation: https://readthedocs.org/projects/hy/builds
+6. Let @paultag and @Kodiologist know that things are ready. Either of them can upload the package into PyPI.
    * `twine upload dist/*`
-5. Fast-forward the `alpha` branch.
-6. Use the new release of Hy for [the web console](https://github.com/hylang/hy-interpreter/).
+7. Similarly, publish the corresponding new release of Hyrule.
+   * Add a commit (only for the new version tag, not `master`) that sets Hyrule's version number and declares a dependency on the Hy release in `setup.py`.
+8. Use the new releases of Hy and Hyrule for [the web console](https://github.com/hylang/hy-interpreter/).

@@ -15,4 +15,4 @@
    * `twine upload dist/*`
 7. Similarly, publish the corresponding new release of Hyrule.
    * Add a commit (only for the new version tag, not `master`) that sets Hyrule's version number and declares a dependency on the Hy release in `setup.py`.
-8. Use the new releases of Hy and Hyrule for [the web console](https://github.com/hylang/hy-interpreter/).
+8. Use the new releases of Hy and Hyrule for [Try Hy](https://github.com/hylang/hyhomepage/).

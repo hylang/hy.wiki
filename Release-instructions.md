@@ -5,7 +5,7 @@
    * `python3 setup.py sdist` to create the source distribution.
      * We no longer distribute wheels, because this prevents precompiling the Hy code during installation.
    * Create a new virtualenv and install the created package there for testing:
-     * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [source distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy``
+     * ``virtualenv tenv -p python3 && cd tenv && source ./bin/activate && pip install fastentrypoints && pip install [source distribution file] && deactivate && source ./bin/activate && echo `type hy` && echo '(+ 1 1)' | hy -i``
 3. Publish the release on GitHub.
    * `git push --tags origin`
    * Add an item to https://github.com/hylang/hy/releases .

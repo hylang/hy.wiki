@@ -19,5 +19,6 @@
 9. Let @paultag and @Kodiologist know that things are ready. Either of them can upload the package into PyPI.
    * `twine upload dist/*`
 10. Similarly, publish the corresponding new release of Hyrule.
+   * Update `hy_version` in Hyrule's `docs/conf.py`.
    * Add a commit (only for the new version tag, not `master`) that sets Hyrule's version number and declares a dependency on the Hy release in `setup.py`.
 11. Use the new releases of Hy and Hyrule for [Try Hy](https://github.com/hylang/hyhomepage/).

@@ -1,0 +1,8 @@
+If it takes some adjustments to get a Python package to work well with Hy, describe them here. For general advice on using Python from Hy (not specific to one package), see `the manual <http://hylang.org/hy/doc>`_.
+
+pytest
+======
+
+Use a ``conftest.py`` `like Hyrule's <https://github.com/hylang/hyrule/blob/master/conftest.py>`_ to collect tests from Hy files, and set the configuration option ``python_functions`` `as in Hyrule <https://github.com/hylang/hyrule/blob/master/pytest.ini>`_ to collect tests with mangled names.
+
+When listing a Hy file to run tests from on the command line, as in ``pytest tests/test_phooey.hy``, use ``--assert=plain`` to keep pytest from interpreting the file as Python.

@@ -1,1 +1,1 @@
-Welcome to the hy wiki!
+Welcome to the Hy wiki!

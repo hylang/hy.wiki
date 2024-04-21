@@ -1,4 +1,4 @@
-If it takes some adjustments to get a Python package to work well with Hy, describe them here. For general advice on using Python from Hy (not specific to one package), see `the manual <http://hylang.org/hy/doc>`_.
+If it takes some adjustments to get some software or service, such as a specific Python package, to work well with Hy, describe the necessary adjustments here. For general advice on using Python from Hy, see `the manual <http://hylang.org/hy/doc>`_.
 
 pytest
 ======

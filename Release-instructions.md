@@ -16,7 +16,6 @@
    * Add an item to https://github.com/hylang/hy/releases .
 9. Fast-forward the `stable` branch on GitHub.
 10. Upload the new manual to Hylang.org.
-   * Update `HY-LATEST-DOCS-VERSION` on the server.
 11. Update the redirects http://hylang.org/hy/doc and http://hylang.org/hyrule/doc .
 12. Let @paultag and @Kodiologist know that things are ready. Either of them can upload the package into PyPI.
    * `twine upload dist/*`
